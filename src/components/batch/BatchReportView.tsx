@@ -115,7 +115,7 @@ export const BatchReportView: React.FC<BatchReportViewProps> = ({ batch, onClose
         </div>
 
         <span className="text-xs font-bold font-mono text-emerald-800 bg-white border border-emerald-300 px-3 py-1 rounded">
-          STATUS: {t('readyForPackaging')}
+          STATUS: {t('readyForQualityCheck')}
         </span>
       </div>
 

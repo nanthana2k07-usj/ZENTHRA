@@ -14,8 +14,7 @@ import {
   Flame,
   Sun,
   Sparkles,
-  CheckCircle2,
-  ArrowRight
+  CheckCircle2
 } from 'lucide-react';
 
 export const LiveDryingView: React.FC = () => {
@@ -38,21 +37,12 @@ export const LiveDryingView: React.FC = () => {
             </h3>
             <p className="text-xs text-emerald-100 mt-0.5">{t('dryingCompleteDesc')}</p>
           </div>
-          <div className="flex items-center space-x-2">
-            <button
-              onClick={() => setActiveTab('history')}
-              className="bg-white text-emerald-800 hover:bg-emerald-50 text-xs font-bold px-4 py-2 rounded-lg transition-colors shadow-sm"
-            >
-              {t('viewReportBtn')}
-            </button>
-            <button
-              onClick={() => setActiveTab('packaging')}
-              className="bg-slate-900 hover:bg-black text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors shadow-sm flex items-center space-x-1"
-            >
-              <span>{t('proceedPackagingBtn')}</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </button>
-          </div>
+          <button
+            onClick={() => setActiveTab('history')}
+            className="bg-white text-emerald-800 hover:bg-emerald-50 text-xs font-bold px-4 py-2 rounded-lg transition-colors shadow-sm"
+          >
+            {t('viewReportBtn')}
+          </button>
         </div>
       )}
 

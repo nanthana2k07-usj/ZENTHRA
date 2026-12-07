@@ -5,7 +5,6 @@ import { Sidebar } from './components/layout/Sidebar';
 import { LiveDryingView } from './components/dashboard/LiveDryingView';
 import { NewBatchModal } from './components/batch/NewBatchModal';
 import { BatchHistoryView } from './components/batch/BatchHistoryView';
-import { PackagingView } from './components/packaging/PackagingView';
 import { MyMachineView } from './components/machine/MyMachineView';
 import { SystemDiagnosticsView } from './components/system/SystemDiagnosticsView';
 import { SettingsView } from './components/settings/SettingsView';
@@ -18,7 +17,6 @@ import {
   Flame,
   PlusCircle,
   History,
-  Package,
   Cpu,
   Activity,
   Settings
@@ -52,7 +50,6 @@ const MainContent: React.FC = () => {
     { id: 'live-drying', label: t('navLiveDrying'), icon: Flame },
     { id: 'new-batch', label: t('navNewBatch'), icon: PlusCircle },
     { id: 'history', label: t('navHistory'), icon: History },
-    { id: 'packaging', label: t('navPackaging'), icon: Package },
     { id: 'machine', label: t('navMachine'), icon: Cpu },
     { id: 'diagnostics', label: t('navDiagnostics'), icon: Activity },
     { id: 'settings', label: t('navSettings'), icon: Settings },
@@ -67,8 +64,6 @@ const MainContent: React.FC = () => {
         return <NewBatchModal />;
       case 'history':
         return <BatchHistoryView />;
-      case 'packaging':
-        return <PackagingView />;
       case 'machine':
         return <MyMachineView />;
       case 'diagnostics':

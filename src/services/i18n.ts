@@ -13,7 +13,6 @@ export const translations: Record<Language, Record<string, string>> = {
     navLiveDrying: 'Live Drying',
     navNewBatch: 'New Batch',
     navHistory: 'Batch History',
-    navPackaging: 'Packaging Module',
     navMachine: 'My Machine',
     navDiagnostics: 'System Diagnostics',
     navSettings: 'Settings',
@@ -72,7 +71,7 @@ export const translations: Record<Language, Record<string, string>> = {
     expPREHEAT: 'Preheating chamber to target operational temperature.',
     expACTIVE: 'Active moisture evaporation and moisture extraction.',
     expFINAL: 'Controlled surface moisture stabilization and quality seal.',
-    expCOMPLETE: 'Drying complete. Batch ready for quality check & packaging.',
+    expCOMPLETE: 'Drying complete. Batch ready for quality inspection.',
     expPAUSED: 'Heating suspended. Fan operating in safe mode.',
     expSTOPPED: 'Drying cycle terminated by operator or safety override.',
 
@@ -151,11 +150,10 @@ export const translations: Record<Language, Record<string, string>> = {
 
     // Batch Completion & Report
     dryingCompleteTitle: 'DRYING COMPLETE',
-    dryingCompleteDesc: 'Batch has reached target moisture content and is ready for packaging.',
+    dryingCompleteDesc: 'Batch has reached target moisture content and is ready for quality inspection.',
     saveBatchBtn: 'SAVE BATCH RECORD',
     viewReportBtn: 'VIEW BATCH REPORT',
-    proceedPackagingBtn: 'PROCEED TO PACKAGING',
-    readyForPackaging: 'READY FOR PACKAGING',
+    readyForQualityCheck: 'READY FOR QUALITY CHECK',
     batchReportTitle: 'Official Batch Quality Report',
     printReportBtn: 'Print / Export PDF',
     dryingDuration: 'Drying Duration',
@@ -178,16 +176,6 @@ export const translations: Record<Language, Record<string, string>> = {
     tableFinalHumidity: 'Final Humidity',
     tableStatus: 'Status',
     tableActions: 'Actions',
-
-    // Packaging Module
-    packagingTitle: 'Smart Packaging Module (Prototype)',
-    packStep1: 'Weight Verification',
-    packStep2: 'Filling',
-    packStep3: 'Sealing',
-    packStep4: 'Packaging Complete',
-    packPacksCount: 'Calculated Packets',
-    packSize: 'Packet Unit Size (g)',
-    startPackaging: 'Start Automated Packaging Flow',
 
     // My Machine & Ownership Security
     myMachineTitle: 'Machine Security & Ownership',
@@ -260,7 +248,6 @@ export const translations: Record<Language, Record<string, string>> = {
     navLiveDrying: 'நேரலை உலர்த்தல்',
     navNewBatch: 'புதிய தொகுதி',
     navHistory: 'தொகுதி வரலாறு',
-    navPackaging: 'பேக்கேஜிங் தொகுதி',
     navMachine: 'எனது இயந்திரம்',
     navDiagnostics: 'கணினி கண்டறிதல்',
     navSettings: 'அமைப்புகள்',
@@ -398,11 +385,10 @@ export const translations: Record<Language, Record<string, string>> = {
 
     // Batch Completion & Report
     dryingCompleteTitle: 'உலர்த்தல் முடிவடைந்தது',
-    dryingCompleteDesc: 'தொகுதி இலக்கு ஈரப்பதத்தை அடைந்தது. பேக்கேஜிங்கிற்கு தயார்.',
+    dryingCompleteDesc: 'தொகுதி இலக்கு ஈரப்பதத்தை அடைந்தது. தரச் சோதனைக்கு தயார்.',
     saveBatchBtn: 'தொகுதி பதிவை சேமி',
     viewReportBtn: 'அறிக்கையைப் பார்',
-    proceedPackagingBtn: 'பேக்கேஜிங்கிற்கு செல்',
-    readyForPackaging: 'பேக்கேஜிங்கிற்கு தயார்',
+    readyForQualityCheck: 'தரச் சோதனைக்கு தயார்',
     batchReportTitle: 'தொகுதி தர அறிக்கை',
     printReportBtn: 'அறிக்கையை அச்சிடு',
     dryingDuration: 'உலர்த்தும் நேரம்',
@@ -425,16 +411,6 @@ export const translations: Record<Language, Record<string, string>> = {
     tableFinalHumidity: 'இறுதி ஈரப்பதம்',
     tableStatus: 'நிலை',
     tableActions: 'செயல்கள்',
-
-    // Packaging Module
-    packagingTitle: 'ஸ்மார்ட் பேக்கேஜிங் தொகுதி',
-    packStep1: 'எடை சரிபார்ப்பு',
-    packStep2: 'நிரப்புதல்',
-    packStep3: 'சீலிங்',
-    packStep4: 'பேக்கேஜிங் முடிந்தது',
-    packPacksCount: 'பாக்கெட்டுகளின் எண்ணிக்கை',
-    packSize: 'பாக்கெட் அளவு (g)',
-    startPackaging: 'பேக்கேஜிங்கைத் தொடங்கு',
 
     // My Machine
     myMachineTitle: 'இயந்திர பாதுகாப்பு மற்றும் உரிமையாளர்',
@@ -507,7 +483,6 @@ export const translations: Record<Language, Record<string, string>> = {
     navLiveDrying: 'लाइव सुखाना',
     navNewBatch: 'नया बैच',
     navHistory: 'बैच इतिहास',
-    navPackaging: 'पैकेजिंग मॉड्यूल',
     navMachine: 'मेरी मशीन',
     navDiagnostics: 'सिस्टम डायग्नोस्टिक्स',
     navSettings: 'सेटिंग्स',
@@ -645,11 +620,10 @@ export const translations: Record<Language, Record<string, string>> = {
 
     // Batch Completion & Report
     dryingCompleteTitle: 'सुखाना पूर्ण हुआ',
-    dryingCompleteDesc: 'बैच लक्षित आर्द्रता तक पहुंच गया है और पैकिंग के लिए तैयार है।',
+    dryingCompleteDesc: 'बैच लक्षित आर्द्रता तक पहुंच गया है और गुणवत्ता जांच के लिए तैयार है।',
     saveBatchBtn: 'बैच रिकॉर्ड सहेजें',
     viewReportBtn: 'रिपोर्ट देखें',
-    proceedPackagingBtn: 'पैकेजिंग पर जाएं',
-    readyForPackaging: 'पैकेजिंग के लिए तैयार',
+    readyForQualityCheck: 'गुणवत्ता जांच के लिए तैयार',
     batchReportTitle: 'आधिकारिक बैच गुणवत्ता रिपोर्ट',
     printReportBtn: 'रिपोर्ट प्रिंट / डाउनलोड करें',
     dryingDuration: 'सुखाने की अवधि',
@@ -672,16 +646,6 @@ export const translations: Record<Language, Record<string, string>> = {
     tableFinalHumidity: 'अंतिम आर्द्रता',
     tableStatus: 'स्थिति',
     tableActions: 'कार्रवाई',
-
-    // Packaging Module
-    packagingTitle: 'स्मार्ट पैकेजिंग मॉड्यूल',
-    packStep1: 'वजन सत्यापन',
-    packStep2: 'भरना',
-    packStep3: 'सीलिंग',
-    packStep4: 'पैकेजिंग पूर्ण',
-    packPacksCount: 'पैकेटों की संख्या',
-    packSize: 'पैकेट इकाई आकार (g)',
-    startPackaging: 'पैकेजिंग शुरू करें',
 
     // My Machine
     myMachineTitle: 'मशीन सुरक्षा और स्वामित्व',
