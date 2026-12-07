@@ -8,8 +8,7 @@ import {
   History,
   Cpu,
   Activity,
-  Settings,
-  ShieldCheck
+  Settings
 } from 'lucide-react';
 
 export const Sidebar: React.FC = () => {
@@ -31,10 +30,6 @@ export const Sidebar: React.FC = () => {
       <div>
         <div className="p-5 border-b border-slate-800">
           <ZenthraLogo size={36} showText={true} />
-          <div className="mt-3 flex items-center justify-between bg-slate-800/80 rounded-lg px-2.5 py-1 text-[10px] text-slate-300">
-            <span className="font-mono">{t('sihBadge')}</span>
-            <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-          </div>
         </div>
 
         {/* Navigation Links */}

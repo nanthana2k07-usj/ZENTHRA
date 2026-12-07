@@ -17,7 +17,7 @@ class MachineSecurityService {
         ownerId: 'usr_demo_001',
         status: 'ONLINE',
         lastSeen: new Date().toISOString(),
-        firmwareVersion: 'v2.4.1-SIH-HW',
+        firmwareVersion: 'v2.4.1',
       };
       this.machines.push(demoMachine);
       this.saveMachines();
@@ -67,7 +67,7 @@ class MachineSecurityService {
       ownerId,
       status: 'ONLINE',
       lastSeen: new Date().toISOString(),
-      firmwareVersion: 'v2.4.1-SIH-HW',
+      firmwareVersion: 'v2.4.1',
     };
 
     this.machines.push(newMachine);

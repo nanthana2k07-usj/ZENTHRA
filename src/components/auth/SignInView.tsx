@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../../context/AppContext';
 import { ZenthraLogo } from '../common/ZenthraLogo';
-import { LogIn, Key, Mail, Sparkles, ShieldCheck } from 'lucide-react';
+import { LogIn, Key, Mail, Sparkles } from 'lucide-react';
 
 export const SignInView: React.FC = () => {
   const { signIn, demoSignIn, setActiveTab, t } = useApp();
@@ -102,7 +102,7 @@ export const SignInView: React.FC = () => {
             className="w-full py-2.5 bg-slate-900 hover:bg-black text-white font-bold text-xs rounded-lg transition-colors flex items-center justify-center space-x-2"
           >
             <Sparkles className="w-4 h-4 text-amber-400" />
-            <span>{t('demoLoginBtn')} (SIH Judge Quick Entry)</span>
+            <span>{t('quickLoginBtn')}</span>
           </button>
 
           <div className="text-center">
@@ -115,10 +115,6 @@ export const SignInView: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-6 flex items-center justify-center space-x-2 text-[10px] text-slate-400 font-mono">
-          <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-          <span>{t('sihBadge')}</span>
-        </div>
       </div>
     </div>
   );

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ZenthraLogo } from '../common/ZenthraLogo';
-import { ShieldCheck, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 interface SplashLoadingViewProps {
   onComplete: () => void;
@@ -87,12 +87,6 @@ export const SplashLoadingView: React.FC<SplashLoadingViewProps> = ({ onComplete
         <span>Open App Directly</span>
         <ArrowRight className="w-3.5 h-3.5 text-emerald-400" />
       </button>
-
-      {/* Footer Badge */}
-      <div className="absolute bottom-6 flex items-center space-x-2 text-[10px] text-slate-500 font-mono">
-        <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
-        <span>Smart India Hackathon Hardware Project</span>
-      </div>
     </div>
   );
 };

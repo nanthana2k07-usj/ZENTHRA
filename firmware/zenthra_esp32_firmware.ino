@@ -1,7 +1,7 @@
 /*
   ====================================================================
   ZENTHRA - Smart Agarbatti Drying System
-  Official ESP32 Hardware Firmware (SIH Hardware Edition)
+  Official ESP32 Hardware Firmware
   ====================================================================
   
   Unique Machine Serial: ZNT-2026-001
@@ -26,7 +26,7 @@
 // UNIQUE MACHINE SECURITY IDENTIFIER
 // --------------------------------------------------------------------
 const char* MACHINE_NUMBER = "ZNT-2026-001";
-const char* FIRMWARE_VERSION = "v2.4.1-SIH-HW";
+const char* FIRMWARE_VERSION = "v2.4.1";
 
 // Wi-Fi Credentials
 const char* WIFI_SSID = "YOUR_WIFI_SSID";

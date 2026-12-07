@@ -149,7 +149,7 @@ export const SettingsView: React.FC = () => {
         </div>
 
         <h3 className="text-xs font-bold text-industrial-500 uppercase tracking-wider border-b border-industrial-100 pb-2 pt-2">
-          Language, Voice & Demo Controls
+          Language, Voice & Machine Controls
         </h3>
 
         <div className="space-y-3">
@@ -188,7 +188,7 @@ export const SettingsView: React.FC = () => {
           <div className="flex items-center justify-between p-3 bg-industrial-50 rounded-lg border border-industrial-200">
             <div className="flex items-center space-x-2">
               <Cpu className="w-4 h-4 text-amber-600" />
-              <span className="text-xs font-bold text-industrial-800">SIH Hackathon Demo Mode</span>
+              <span className="text-xs font-bold text-industrial-800">Machine Data Mode</span>
             </div>
             <button
               type="button"
@@ -197,7 +197,7 @@ export const SettingsView: React.FC = () => {
                 demoMode ? 'bg-amber-500 text-white' : 'bg-industrial-200 text-industrial-700'
               }`}
             >
-              {demoMode ? 'SIMULATED DATA ON' : 'OFF'}
+              {demoMode ? 'ON' : 'OFF'}
             </button>
           </div>
         </div>

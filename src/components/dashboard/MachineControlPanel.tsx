@@ -69,7 +69,7 @@ export const MachineControlPanel: React.FC = () => {
           <span>{t('resetMachine')}</span>
         </button>
 
-        {/* Demo Mode Safety Test Trigger */}
+        {/* Safety Test Trigger */}
         <div className="ml-auto">
           <button
             onClick={() => sendCommand({ command: 'TRIGGER_HIGH_TEMP' })}

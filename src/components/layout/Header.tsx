@@ -12,7 +12,6 @@ export const Header: React.FC = () => {
     setLanguage,
     voiceEnabled,
     setVoiceEnabled,
-    demoMode,
     user,
     signOut,
     t,
@@ -76,14 +75,6 @@ export const Header: React.FC = () => {
             {t('lastUpdated')}: {secondsAgo}{t('secondsAgo')}
           </span>
         </div>
-
-        {/* Center: SIH Badge & Demo Mode */}
-        {demoMode && (
-          <div className="hidden md:flex items-center space-x-2 bg-amber-50 border border-amber-200 text-amber-800 text-xs px-3 py-1 rounded-lg font-medium">
-            <span className="w-2 h-2 rounded-full bg-amber-500"></span>
-            <span>{t('demoModeBadge')}</span>
-          </div>
-        )}
 
         {/* Right: Language, Voice, Install App & Profile */}
         <div className="flex items-center space-x-2">

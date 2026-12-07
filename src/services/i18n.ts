@@ -6,7 +6,6 @@ export const translations: Record<Language, Record<string, string>> = {
     appName: 'ZENTHRA',
     tagline: 'Intelligent Drying. Consistent Quality.',
     slogan: 'Smart Agarbatti Drying System',
-    sihBadge: 'Smart India Hackathon Hardware Project',
 
     // Navigation
     navDashboard: 'Dashboard Overview',
@@ -24,7 +23,6 @@ export const translations: Record<Language, Record<string, string>> = {
     statusMaintenance: 'MAINTENANCE',
     lastUpdated: 'Last updated',
     secondsAgo: 's ago',
-    demoModeBadge: 'DEMO MODE - SIMULATED IOT DATA',
     voiceGuideToggle: 'Voice Guide',
     voiceGuideOn: 'Voice Guide ON',
     voiceGuideOff: 'Voice Guide OFF',
@@ -219,7 +217,7 @@ export const translations: Record<Language, Record<string, string>> = {
     connectMachineBtn: 'Connect Machine',
     alreadyAccount: 'Already have an account? Sign In',
     needAccount: 'Don\'t have an account? Register',
-    demoLoginBtn: 'Instant Demo Sign In',
+    quickLoginBtn: 'Quick Sign In',
     connectedSuccess: 'Machine Connected Successfully',
 
     // Settings
@@ -241,7 +239,6 @@ export const translations: Record<Language, Record<string, string>> = {
     appName: 'ZENTHRA',
     tagline: 'அறிவார்ந்த உலர்த்தல். நிலையான தரம்.',
     slogan: 'ஸ்மார்ட் அகர்பத்தி உலர்த்தும் கணினி',
-    sihBadge: 'ஸ்மார்ட் இந்தியா ஹேக்கத்தான் திட்டம்',
 
     // Navigation
     navDashboard: 'டாஷ்போர்டு மேலோட்டம்',
@@ -259,7 +256,6 @@ export const translations: Record<Language, Record<string, string>> = {
     statusMaintenance: 'பராமரிப்பு',
     lastUpdated: 'கடைசியாக புதுப்பிக்கப்பட்டது',
     secondsAgo: 'வினாடி முன்பு',
-    demoModeBadge: 'டெமோ பயன்முறை - மாதிரி தரவு',
     voiceGuideToggle: 'குரல் வழிகாட்டி',
     voiceGuideOn: 'குரல் வழிகாட்டி ஆன்',
     voiceGuideOff: 'குரல் வழிகாட்டி ஆஃப்',
@@ -454,7 +450,7 @@ export const translations: Record<Language, Record<string, string>> = {
     connectMachineBtn: 'இயந்திரத்தை இணை',
     alreadyAccount: 'ஏற்கனவே கணக்கு உள்ளதா? உள்நுழை',
     needAccount: 'கணக்கு இல்லையா? பதிவு செய்',
-    demoLoginBtn: 'டெமோ உள்நுழைவு',
+    quickLoginBtn: 'விரைவு உள்நுழைவு',
     connectedSuccess: 'இயந்திரம் வெற்றிகரமாக இணைக்கப்பட்டது',
 
     // Settings
@@ -476,7 +472,6 @@ export const translations: Record<Language, Record<string, string>> = {
     appName: 'ZENTHRA',
     tagline: 'बुद्धिमान सुखाना। निरंतर गुणवत्ता।',
     slogan: 'स्मार्ट अगरबत्ती सुखाने की प्रणाली',
-    sihBadge: 'स्मार्ट इंडिया हैकथॉन प्रोजेक्ट',
 
     // Navigation
     navDashboard: 'डैशबोर्ड अवलोकन',
@@ -494,7 +489,6 @@ export const translations: Record<Language, Record<string, string>> = {
     statusMaintenance: 'रखरखाव',
     lastUpdated: 'अंतिम अपडेट',
     secondsAgo: 'सेकंड पहले',
-    demoModeBadge: 'डेमो मोड - सिम्युलेटेड डेटा',
     voiceGuideToggle: 'वॉयस गाइड',
     voiceGuideOn: 'वॉयस गाइड चालू',
     voiceGuideOff: 'वॉयस गाइड बंद',
@@ -689,7 +683,7 @@ export const translations: Record<Language, Record<string, string>> = {
     connectMachineBtn: 'मशीन कनेक्ट करें',
     alreadyAccount: 'पहले से खाता है? साइन इन करें',
     needAccount: 'खाता नहीं है? पंजीकरण करें',
-    demoLoginBtn: 'डेमो साइन इन',
+    quickLoginBtn: 'त्वरित साइन इन',
     connectedSuccess: 'मशीन सफलतापूर्वक कनेक्ट हो गई',
 
     // Settings
