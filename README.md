@@ -226,7 +226,7 @@ The system aims to make smart drying technology accessible to small-scale manufa
 
 ## Project Team
 
-**Team HexaNova**
+**Team Lexus**
 
 Developed as an innovation project focused on smart manufacturing, IoT, and accessible technology for small-scale agarbatti artisans.
 
