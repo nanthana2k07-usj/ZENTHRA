@@ -1,4 +1,4 @@
-const CACHE_NAME = 'zenthra-app-v2';
+const CACHE_NAME = 'zenthra-app-v3';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
